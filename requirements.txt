@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+redis
+python-jose[cryptography]
+python-dotenv
+websockets
+python-multipart
