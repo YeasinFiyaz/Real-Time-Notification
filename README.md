@@ -26,8 +26,3 @@ The system supports secure admin-only notification broadcasting and live client 
 ✅ PostgreSQL Persistent Storage  
 ✅ Redis Message Queue Integration  
 
---
-
-```bash
-git clone https://github.com/YeasinFiyaz/Real-Time-Notification.git
-cd Real-Time-Notification
